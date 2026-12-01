@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="th">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>สมัครสมาชิก - BusAndVan</title>
+        <style>
+            a, u {
+                color: black;
+                text-decoration: none;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>BusAndVan - สมัครสมาชิก</h1>
+
+        <form>
+            <!-- ===== 1. ข้อมูลส่วนตัว ===== -->
+            <fieldset>
+                <legend>ข้อมูลส่วนตัว</legend>
+
+                <p>
+                    <label for="firstname">ชื่อ</label><br>
+                    <input type="text" id="firstname" name="firstname"
+                        placeholder="ชื่อ" required autocomplete="given-name">
+                </p>
+
+                <p>
+                    <label for="lastname">นามสกุล</label><br>
+                    <input type="text" id="lastname" name="lastname"
+                        placeholder="นามสกุล" required autocomplete="family-name">
+                </p>
+
+                <p>
+                    <label for="email">อีเมล</label><br>
+                    <input type="email" id="email" name="email"
+                        placeholder="กรอกอีเมลของคุณ" required autocomplete="email">
+                </p>
+
+                <p>
+                    <label for="phone">หมายเลขโทรศัพท์ (ไม่บังคับ)</label><br>
+                    <select id="country_code" name="country_code">
+                        <option value="+66" selected>TH +66</option>
+                        <option value="+1">US +1</option>
+                        <option value="+81">JP +81</option>
+                        <option value="+65">SG +65</option>
+                    </select>
+                    <input type="tel" id="phone" name="phone"
+                        placeholder="กรอกหมายเลขโทรศัพท์ของคุณ"
+                        pattern="[0-9]{8,10}"
+                        title="กรอกตัวเลข 8-10 หลัก"
+                        autocomplete="tel-national">
+                </p>
+            </fieldset>
+
+            <!-- ===== 2. ความปลอดภัยและข้อตกลง ===== -->
+            <fieldset>
+                <legend>ตั้งค่ารหัสผ่านและข้อตกลง</legend>
+
+                <p>
+                    <label for="password">รหัสผ่าน</label><br>
+                    <input type="password" id="password" name="password"
+                        placeholder="กรอกรหัสผ่าน"
+                        required minlength="8" autocomplete="new-password">
+                </p>
+
+                <p>
+                    <label for="confirm_password">ยืนยันรหัสผ่าน</label><br>
+                    <input type="password" id="confirm_password" name="confirm_password"
+                        placeholder="ยืนยันรหัสผ่าน"
+                        required minlength="8" autocomplete="new-password">
+                </p>
+
+                <p>
+                    <input type="checkbox" id="accept" name="accept" value="yes" required>
+                    <label for="accept">
+                        ฉันยอมรับ เงื่อนไขการใช้งาน และ นโยบายความเป็นส่วนตัว
+                    </label>
+                </p>
+
+                <p>
+                    <button type="submit">ดำเนินการต่อ</button>
+                    <button type="reset">ล้างข้อมูล</button>
+                </p>
+            </fieldset>
+        </form>
+
+        <hr>
+        <p>หรือ</p>
+        <p>
+            <button type="button">สมัครด้วย Google</button>
+        </p>
+        <p>
+            มีบัญชีแล้ว? <strong>เข้าสู่ระบบ</strong>
+        </p>
+    </body>
+</html>
